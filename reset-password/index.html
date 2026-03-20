@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Redirecting...</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  </head>
+  <body>
+    <p style="font-family:sans-serif;text-align:center;margin-top:40px;">
+      Opening Smart Sleepy App...
+    </p>
+    <script>
+      const params = window.location.search;
+      window.location.href = "smartsleepyapp://reset-password" + params;
+    </script>
+  </body>
+</html>
